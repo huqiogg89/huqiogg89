@@ -8,6 +8,10 @@
 
 ## Живые MVP и ключевые кейсы *(задача → решение → результат)*
 
+- [**`novaskill-dashboard`**](https://github.com/huqiogg89/novaskill-dashboard) · [**Live Demo**](https://novaskill-dashboard-seven.vercel.app) · [**Telegram-бот @iloyou1489superbot**](https://t.me/iloyou1489superbot)
+  - *Задача:* собрать интерактивный отчёт для коммерческого директора о переходе с аутсорса на собственный отдел продаж и подключить Telegram-бота как базу email поверх Google Таблицы.
+  - *Решение и результат:* на `Next.js 15`, `React 19`, `TypeScript`, `Tailwind v4`, `Motion` и `Recharts` реализованы 6-осевой радар, график потока с трассировкой, синхронная воронка, калькулятор смены (`4–12` чел.), скроллируемая рекомендация с генерацией кириллического PDF (`pdfmake`) и адаптив до `320px` по WCAG AA; бот на Vercel API Routes + `Google Apps Script` пишет лиды по МСК со статусами, опечатками, `callback_query`-удалением и CSV-выгрузкой (`8/8` тестов `Vitest`).
+
 - [**`plazma-buyer-portal`**](https://github.com/huqiogg89/plazma-buyer-portal) · [**Live Demo**](https://plazma-buyer-portal.vercel.app)
   - *Задача:* сделать понятный B2B-кабинет покупателя под заявку со статусами, частичным подбором позиций и счётом.
   - *Решение и результат:* за 1 день собран и задеплоен на Vercel прототип (`Next.js 15`, `React 19`, `TypeScript`, `Tailwind v4`, `Motion`) с 5-шаговым интерактивным степпером, поиском и сортировкой позиций, корректным расчётом в копейках без искажения «неподобранных» строк, PDF-счётом и `4/4` unit-тестами `Vitest`.
@@ -49,9 +53,9 @@
 ## Технологический стек
 
 - **Backend и боты:** Python, FastAPI, aiohttp, Flask, aiogram 3, REST API, Webhooks, JSON, httpx, pydantic
-- **Frontend и MVP:** Next.js 15/16, React 19, TypeScript, Tailwind CSS, Motion, Vercel
-- **Базы данных и парсинг:** PostgreSQL, SQLite, SQL, парсинг и очистка данных (`yt-dlp`, VK API, Apify), CSV / Excel
-- **Автоматизация и AI:** n8n, Make.com, LLM API (OpenAI, Claude, Gemini), AI-агенты, промпт-инжиниринг, Cursor, Claude Code
+- **Frontend и MVP:** Next.js 15/16, React 19, TypeScript, Tailwind CSS, Motion, Recharts, `pdfmake`, Vercel
+- **Базы данных и парсинг:** PostgreSQL, SQLite, SQL, Google Apps Script, парсинг и очистка данных (`yt-dlp`, VK API, Apify), CSV / Excel
+- **Автоматизация и AI:** n8n, Make.com, LLM API (OpenAI, Claude, Gemini), AI-агенты, промпт-инжиниринг, Antigravity, Cursor, Claude Code, Z-code
 - **Инфраструктура и тестирование:** Docker, Docker Compose, Linux (Ubuntu, `systemd`), Nginx, Git, GitHub, Cloudflare Tunnel/Workers, `pytest`, `Vitest`, `Playwright`
 - **Языки:** Русский (родной), Английский (B2), Китайский (уровень B2 / оценка преподавателя HSK 5, без сертификата)
 
