@@ -8,6 +8,10 @@
 
 ## Живые MVP и ключевые кейсы *(задача → решение → результат)*
 
+- [**`expim-analytics`**](https://github.com/huqiogg89/expim-analytics) · [**Live Demo**](https://expim-analytics-rho.vercel.app)
+  - *Задача:* разработать архитектуру БД и рабочий прототип управленческой аналитики для селлеров Ozon и Wildberries с точным расчётом себестоимости методом FIFO.
+  - *Решение и результат:* на `Next.js 15`, `React 19`, `TypeScript`, `Tailwind v4` и `Recharts` реализованы FIFO-движок (`8/8` unit-тестов `Vitest`), воронка маржи по площадкам, журнал операций с детализацией списаний и удержаний, добавление новых поставок/продаж с пересчётом, экспорт PDF (`pdfmake`), а также полная DDL-схема PostgreSQL (`sql/schema.sql`) и отчётный SQL-запрос (`sql/profit_report.sql`).
+
 - [**`novaskill-dashboard`**](https://github.com/huqiogg89/novaskill-dashboard) · [**Live Demo**](https://novaskill-dashboard-seven.vercel.app) · [**Telegram-бот @iloyou1489superbot**](https://t.me/iloyou1489superbot)
   - *Задача:* собрать интерактивный отчёт для коммерческого директора о переходе с аутсорса на собственный отдел продаж и подключить Telegram-бота как базу email поверх Google Таблицы.
   - *Решение и результат:* на `Next.js 15`, `React 19`, `TypeScript`, `Tailwind v4`, `Motion` и `Recharts` реализованы 6-осевой радар, график потока с трассировкой, синхронная воронка, калькулятор смены (`4–12` чел.), скроллируемая рекомендация с генерацией кириллического PDF (`pdfmake`) и адаптив до `320px` по WCAG AA; бот на Vercel API Routes + `Google Apps Script` пишет лиды по МСК со статусами, опечатками, `callback_query`-удалением и CSV-выгрузкой (`8/8` тестов `Vitest`).
